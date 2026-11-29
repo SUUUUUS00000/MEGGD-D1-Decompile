@@ -1,3 +1,4 @@
+![Release coming soon](https://github.com/user-attachments/assets/c971d1df-7eb1-4031-9f62-8d900f9af798)
 ## MEGGD-D1
 - The script is currently in beta testing and is not available to the public.
 - The project will not be released as open source, I originally planned to create it closed but publicly available for everyone after release.
