@@ -44,14 +44,6 @@
       font-weight: 500;
       fill: #ffffff;
     }
-    #ch {
-      cursor: pointer;
-      transition: filter 0.25s ease;
-    }
-    #ch:focus-visible { outline: none; }
-    #ch[data-ok="1"]:hover {
-      filter: drop-shadow(0 0 12px rgba(144, 144, 50, 0.28));
-    }
     #soon {
       font-family: 'Caveat', cursive;
       font-weight: 600;
@@ -76,7 +68,7 @@
           <text id="ms" x="83" y="207" font-size="162" opacity="0" pointer-events="none" aria-hidden="true">MEGGD-Decompile</text>
           <g id="cs"></g>
           <text id="soon" text-anchor="middle">Soon<tspan font-size="88">. . .</tspan></text>
-          <g id="ch" opacity="0" tabindex="0" aria-label="MEGGD-Decompile">
+          <g id="ch" opacity="0">
             <g id="pv">
               <g id="sz">
                 <rect x="0" y="0" width="177" height="150" rx="20" fill="transparent"></rect>
@@ -407,7 +399,6 @@
       function reset() {
         if (raf) cancelAnimationFrame(raf);
         raf = null;
-        ch.removeAttribute("data-ok");
         soon.style.opacity = "0";
         soon.style.transform = "translateY(8px)";
         chars.forEach(c => { c.tt = null; c.ok = false; c.el.setAttribute("opacity", "0"); c.el.removeAttribute("transform"); });
@@ -479,7 +470,6 @@
             chars.forEach(c => { c.el.setAttribute("opacity", "1"); c.el.removeAttribute("transform"); c.ok = true; });
             busy = false;
             raf = null;
-            ch.setAttribute("data-ok", "1");
             setTimeout(() => {
               if (!busy) {
                 soon.style.opacity = "1";
@@ -491,10 +481,6 @@
 
         raf = requestAnimationFrame(tick);
       }
-
-      ch.addEventListener("click", play);
-      ch.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(); } });
-      window.addEventListener("keydown", e => { if (e.key === "r" || e.key === "R" || e.key === "к" || e.key === "К") play(); });
 
       waitFonts().then(() => { setup(); play(); });
     })();
