@@ -1,9 +1,10 @@
 ![Release coming soon](https://github.com/user-attachments/assets/c971d1df-7eb1-4031-9f62-8d900f9af798)
-[Visit the website](https://suuuuus00000.github.io/MEGGD-D1-Decompile/) The release date will be provided in the coming days.
+[Visit the website](https://suuuuus00000.github.io/MEGGD-D1-Decompile/) Take a look at the future site.
 ## MEGGD-D1
 - The script is currently in beta testing and is not available to the public.
 - The project will not be released as open source, I originally planned to create it closed but publicly available for everyone after release.
 - [Update 21.11.26] At the moment, the project produces higher quality results compared to the previous ones, but it can produce slightly different but independent results in working with the original. The examples of the decompiler's work have not been changed!
+- [Update 30.11.26] The decompiler release date will be January 1, 27th.
 
 ## Possibilities
 - The decompiler was tested on the following scripts: **Adonis**, **Dex**, **Infinity Yield**.
